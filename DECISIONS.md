@@ -93,6 +93,29 @@ The proposed architecture and AI technologies will be evaluated during developme
 
 Major architectural changes must be discussed before implementation.
 
+## Architecture Decisions
+
+### Modular Monolith
+- Decision date: 20 December 2026
+- Status: Agreed
+
+AgroMind will initially use a Modular Monolith architecture.
+
+- Flask will be the main backend application.
+- Flask Blueprints will organize application routes.
+- Application services will contain reusable business logic.
+- Machine Learning, Computer Vision, RAG and Agentic AI
+  will remain in separate Python modules.
+- These modules will initially run within the same Python project.
+- MySQL with PyMySQL and normal SQL queries will manage
+  the main application database.
+- The frontend will use HTML, CSS, JavaScript and Bootstrap.
+
+Microservices will not be introduced initially.
+We may reconsider this if future technical requirements justify it.
+
+Core farm-management functionality should continue working
+even when external AI services are unavailable.
 ---
 
 **Note:** New decisions and changes should be appended to this document rather than silently replacing previous agreements.

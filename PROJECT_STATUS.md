@@ -128,3 +128,22 @@ The initial development environment and GitHub repository have been established.
 - Maintain documentation as the project evolves.
 - Keep core farm-management functionality independent of external AI API availability.
 - Never mark a feature complete without testing it.
+## Architecture Planning
+
+Status: Agreed — not yet implemented.
+
+- Modular Monolith architecture selected.
+- Flask will be the main backend.
+- Blueprints will organize routes.
+- Services will separate business logic.
+- ML, Computer Vision, RAG and Agentic AI will remain
+  separate modules within the Python project initially.
+- MySQL with PyMySQL and normal SQL queries will be used.
+
+## Next Steps
+
+1. Design the database entities and relationships.
+2. Review the database design.
+3. Create the initial database and tables.
+4. Implement the Flask application structure.
+5. Establish and test the MySQL connection.
