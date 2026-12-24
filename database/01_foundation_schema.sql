@@ -195,3 +195,4 @@ FROM users u
 JOIN farms f ON u.user_id = f.user_id
 JOIN plots p ON f.farm_id = p.farm_id
 JOIN plot_zones z ON p.plot_id = z.plot_id;
+
